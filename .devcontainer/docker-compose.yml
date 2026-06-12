@@ -15,8 +15,8 @@ services:
     image: mysql:8.0
     restart: always
     environment:
-      MYSQL_ROOT_PASSWORD: 0wlBear
-      MYSQL_DATABASE: gate-db
+      MYSQL_ROOT_PASSWORD: qian
+      MYSQL_DATABASE: zachary_db
     ports:
       - "3306:3306"
 
@@ -28,6 +28,6 @@ services:
     environment:
       PMA_HOST: db
       PMA_PORT: 3306
-      MYSQL_ROOT_PASSWORD: 0wlBear
+      MYSQL_ROOT_PASSWORD: qian
     volumes:
       - ./phpmyadmin-config.php:/etc/phpmyadmin/config.user.inc.php
