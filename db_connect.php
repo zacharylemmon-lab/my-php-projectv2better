@@ -3,7 +3,7 @@
 $host 	= "db";          	
 $database = "gate_db";   
 $username = "root";       
-$password = "0wlBear";   
+$password = "qian";   
  
 try {
 	$pdo = new PDO("mysql:host=$host;dbname=$database;charset=utf8", $username, $password);
