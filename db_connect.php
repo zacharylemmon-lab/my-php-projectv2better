@@ -1,7 +1,7 @@
 <?php
 // Database connection settings
 $host 	= "db";          	
-$database = "gate_db";   
+$database = "zachary_db";   
 $username = "root";       
 $password = "qian";   
  
